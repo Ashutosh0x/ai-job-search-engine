@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:21:42.911Z",
+  "generatedAt": "2026-11-30T18:51:37.020Z",
   "method": "Role addresses published on employers' own careers/contact pages; address patterns inferred from commit authors in a VERIFIED GitHub organisation; MX/SPF/DMARC checked at domain level. Named recruiters carry public source URLs and never carry an address.",
   "notCollected": [
     "addresses belonging to identifiable individuals",
@@ -8,8 +8,8 @@
   ],
   "summary": {
     "companies": 396,
-    "crawledThisRun": 6,
-    "carriedForward": 390,
+    "crawledThisRun": 0,
+    "carriedForward": 396,
     "skippedForBudget": 0,
     "neverCrawled": 0,
     "withPublishedContacts": 28,
