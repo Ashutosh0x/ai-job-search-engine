@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:53:46.064Z",
+  "generatedAt": "2026-12-13T21:11:17.607Z",
   "method": "Role addresses published on employers' own careers/contact pages; address patterns inferred from commit authors in a VERIFIED GitHub organisation; MX/SPF/DMARC checked at domain level. Named recruiters carry public source URLs and never carry an address.",
   "notCollected": [
     "addresses belonging to identifiable individuals",
@@ -8,8 +8,8 @@
   ],
   "summary": {
     "companies": 396,
-    "crawledThisRun": 0,
-    "carriedForward": 396,
+    "crawledThisRun": 6,
+    "carriedForward": 390,
     "skippedForBudget": 0,
     "neverCrawled": 0,
     "withPublishedContacts": 25,
@@ -15606,7 +15606,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-06T15:28:16.683Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15634,15 +15634,10 @@
           "address": "adam_soc_report@csit.gov.sg",
           "kind": "dmarc",
           "evidence": "ruf= in the _dmarc.csit.gov.sg TXT record (RFC 7489)"
-        },
-        {
-          "address": "leo.cw@csit.gov.sg",
-          "kind": "rdap",
-          "evidence": "RDAP technical entity for csit.gov.sg (rdap.org)"
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-06T15:28:16.684Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15669,7 +15664,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-06T15:28:16.684Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15686,9 +15681,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx2.sgict.gov.sg",
-          "mx4.sgict.gov.sg",
-          "mx1.sgict.gov.sg"
+          "mx3.sgict.gov.sg",
+          "mx1.sgict.gov.sg",
+          "mx4.sgict.gov.sg"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -15699,15 +15694,10 @@
           "address": "gitd_admin@tech.gov.sg",
           "kind": "dmarc",
           "evidence": "ruf= in the _dmarc.tech.gov.sg TXT record (RFC 7489)"
-        },
-        {
-          "address": "poh_quan_wei@tech.gov.sg",
-          "kind": "rdap",
-          "evidence": "RDAP technical entity for tech.gov.sg (rdap.org)"
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-06T15:28:16.684Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15743,7 +15733,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-06T15:28:16.684Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15761,12 +15751,12 @@
         "patterns": [
           {
             "pattern": "{first}.{last}",
-            "share": 0.889,
-            "sampleSize": 8
+            "share": 0.923,
+            "sampleSize": 12
           },
           {
             "pattern": "{last}.{first}",
-            "share": 0.111,
+            "share": 0.077,
             "sampleSize": 1
           }
         ],
@@ -15789,7 +15779,7 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-06T15:28:16.684Z",
+      "crawledAt": "2026-12-13T21:11:01.328Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
