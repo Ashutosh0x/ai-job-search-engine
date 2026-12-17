@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:56:52.227Z",
+  "generatedAt": "2026-12-17T12:51:29.302Z",
   "method": "Role addresses published on employers' own careers/contact pages; address patterns inferred from commit authors in a VERIFIED GitHub organisation; MX/SPF/DMARC checked at domain level. Named recruiters carry public source URLs and never carry an address.",
   "notCollected": [
     "addresses belonging to identifiable individuals",
@@ -8,19 +8,19 @@
   ],
   "summary": {
     "companies": 396,
-    "crawledThisRun": 0,
-    "carriedForward": 396,
+    "crawledThisRun": 390,
+    "carriedForward": 6,
     "skippedForBudget": 0,
     "neverCrawled": 0,
     "withPublishedContacts": 25,
     "publishedContactTotal": 30,
     "withNamedRecruiters": 20,
     "namedRecruiterTotal": 170,
-    "withEmailPattern": 96,
-    "atsOnly": 264,
+    "withEmailPattern": 58,
+    "atsOnly": 297,
     "byReachability": {
-      "pattern": 88,
-      "ats-only": 264,
+      "ats-only": 297,
+      "pattern": 55,
       "direct": 25,
       "named": 19
     }
@@ -34,27 +34,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "salesforce.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.857,
-            "sampleSize": 6
-          },
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.143,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxa-00177002.gslb.pphosted.com",
-          "mxb-00177002.gslb.pphosted.com"
+          "mxb-00177002.gslb.pphosted.com",
+          "mxa-00177002.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -68,10 +53,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:38.630Z",
+      "crawledAt": "2026-12-17T12:45:19.353Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "adobe": {
       "slug": "adobe",
@@ -115,7 +100,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:39.437Z",
+      "crawledAt": "2026-12-17T12:45:19.373Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -133,8 +118,8 @@
         "hasMx": true,
         "mx": [
           "aspmx.l.google.com",
-          "alt3.aspmx.l.google.com",
-          "alt4.aspmx.l.google.com"
+          "alt1.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -153,7 +138,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:39.582Z",
+      "crawledAt": "2026-12-17T12:45:19.483Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -190,7 +175,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:40.015Z",
+      "crawledAt": "2026-12-17T12:45:19.966Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -238,7 +223,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:40.272Z",
+      "crawledAt": "2026-12-17T12:45:20.841Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -275,7 +260,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:24:42.547Z",
+      "crawledAt": "2026-12-17T12:45:21.950Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -293,8 +278,8 @@
         "hasMx": true,
         "mx": [
           "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt3.aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -302,7 +287,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:24:42.992Z",
+      "crawledAt": "2026-12-17T12:45:22.360Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -315,22 +300,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "lyft.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.5,
-            "sampleSize": 2
-          },
-          {
-            "pattern": "{first}{last}",
-            "share": 0.5,
-            "sampleSize": 2
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -344,10 +314,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:44.228Z",
+      "crawledAt": "2026-12-17T12:45:23.210Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "twilio": {
       "slug": "twilio",
@@ -357,17 +327,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "twilio.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 5
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -385,10 +345,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:44.358Z",
+      "crawledAt": "2026-12-17T12:45:24.053Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "dropbox": {
       "slug": "dropbox",
@@ -398,22 +358,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "dropbox.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.667,
-            "sampleSize": 2
-          },
-          {
-            "pattern": "{first}{last}",
-            "share": 0.333,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -432,10 +377,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:45.365Z",
+      "crawledAt": "2026-12-17T12:45:24.402Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "affirm": {
       "slug": "affirm",
@@ -452,17 +397,7 @@
           "evidence": "Published on affirm.com careers/contact pages"
         }
       ],
-      "emailPattern": {
-        "domain": "affirm.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 5
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -476,7 +411,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:45.627Z",
+      "crawledAt": "2026-12-17T12:45:24.578Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -509,7 +444,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:46.757Z",
+      "crawledAt": "2026-12-17T12:45:24.959Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -535,7 +470,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:48.730Z",
+      "crawledAt": "2026-12-17T12:45:25.167Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -562,7 +497,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:49.269Z",
+      "crawledAt": "2026-12-17T12:45:26.860Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -575,17 +510,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "instacart.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 7
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -605,10 +530,10 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:24:50.189Z",
+      "crawledAt": "2026-12-17T12:45:26.905Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "doordash": {
       "slug": "doordash",
@@ -632,7 +557,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:51.213Z",
+      "crawledAt": "2026-12-17T12:45:27.729Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -645,17 +570,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "linkedin.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -675,10 +590,10 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:24:52.024Z",
+      "crawledAt": "2026-12-17T12:45:28.490Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "safe-security": {
       "slug": "safe-security",
@@ -708,7 +623,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:52.401Z",
+      "crawledAt": "2026-12-17T12:45:29.391Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -744,7 +659,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:24:53.464Z",
+      "crawledAt": "2026-12-17T12:45:29.394Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -761,8 +676,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "us-smtp-inbound-1.mimecast.com",
-          "us-smtp-inbound-2.mimecast.com"
+          "us-smtp-inbound-2.mimecast.com",
+          "us-smtp-inbound-1.mimecast.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -791,7 +706,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:53.987Z",
+      "crawledAt": "2026-12-17T12:45:29.622Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -804,17 +719,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "tailscale.com",
-        "patterns": [
-          {
-            "pattern": "{first}",
-            "share": 1,
-            "sampleSize": 9
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -834,10 +739,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:54.090Z",
+      "crawledAt": "2026-12-17T12:45:29.998Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "dragos": {
       "slug": "dragos",
@@ -860,7 +765,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:57.026Z",
+      "crawledAt": "2026-12-17T12:45:32.019Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -887,7 +792,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:58.035Z",
+      "crawledAt": "2026-12-17T12:45:32.282Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -914,7 +819,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:58.427Z",
+      "crawledAt": "2026-12-17T12:45:32.480Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -947,7 +852,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:58.704Z",
+      "crawledAt": "2026-12-17T12:45:33.873Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -987,7 +892,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:58.896Z",
+      "crawledAt": "2026-12-17T12:45:34.472Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -1012,7 +917,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:58.909Z",
+      "crawledAt": "2026-12-17T12:45:34.496Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1029,9 +934,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "alt4.aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
-          "aspmx.l.google.com"
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -1050,7 +955,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:59.529Z",
+      "crawledAt": "2026-12-17T12:45:34.747Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1087,7 +992,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:00.175Z",
+      "crawledAt": "2026-12-17T12:45:35.306Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1124,7 +1029,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:01.452Z",
+      "crawledAt": "2026-12-17T12:45:35.340Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1155,7 +1060,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:02.481Z",
+      "crawledAt": "2026-12-17T12:45:37.412Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1168,11 +1073,21 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "proofpoint.com",
+        "patterns": [
+          {
+            "pattern": "{f}{last}",
+            "share": 1,
+            "sampleSize": 5
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx0b-00148501.pphosted.com",
+          "mxa-00148501.gslb.pphosted.com",
           "mxb-00148501.gslb.pphosted.com",
           "mx0a-00148501.pphosted.com"
         ],
@@ -1198,10 +1113,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:02.486Z",
+      "crawledAt": "2026-12-17T12:45:37.793Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "darktrace": {
       "slug": "darktrace",
@@ -1211,7 +1126,17 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "darktrace.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -1234,10 +1159,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:03.846Z",
+      "crawledAt": "2026-12-17T12:45:38.035Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "fortinet": {
       "slug": "fortinet",
@@ -1247,7 +1172,17 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "fortinet.com",
+        "patterns": [
+          {
+            "pattern": "{f}{last}",
+            "share": 1,
+            "sampleSize": 5
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -1275,10 +1210,10 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:25:08.024Z",
+      "crawledAt": "2026-12-17T12:45:38.422Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "kla": {
       "slug": "kla",
@@ -1308,7 +1243,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:08.944Z",
+      "crawledAt": "2026-12-17T12:45:43.248Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1326,7 +1261,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:29:38.969Z",
+      "crawledAt": "2026-12-17T12:50:35.620Z",
       "error": "analog.com exceeded 90000ms",
       "reachability": "ats-only",
       "atsOnly": true
@@ -1373,7 +1308,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:09.457Z",
+      "crawledAt": "2026-12-17T12:45:45.007Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1400,7 +1335,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:09.523Z",
+      "crawledAt": "2026-12-17T12:45:45.682Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1413,7 +1348,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "sifive.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.667,
+            "sampleSize": 2
+          },
+          {
+            "pattern": "{first}",
+            "share": 0.333,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -1433,10 +1383,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:09.937Z",
+      "crawledAt": "2026-12-17T12:45:46.097Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "astera-labs": {
       "slug": "astera-labs",
@@ -1464,7 +1414,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:11.487Z",
+      "crawledAt": "2026-12-17T12:45:46.174Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1495,7 +1445,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:11.870Z",
+      "crawledAt": "2026-12-17T12:45:46.909Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1534,7 +1484,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:11.907Z",
+      "crawledAt": "2026-12-17T12:45:46.927Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -1578,7 +1528,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:12.893Z",
+      "crawledAt": "2026-12-17T12:45:50.306Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -1634,7 +1584,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:13.816Z",
+      "crawledAt": "2026-12-17T12:45:50.324Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -1665,7 +1615,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:14.861Z",
+      "crawledAt": "2026-12-17T12:45:50.473Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1683,7 +1633,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:29:42.355Z",
+      "crawledAt": "2026-12-17T12:50:36.596Z",
       "error": "caterpillar.com exceeded 90000ms",
       "reachability": "ats-only",
       "atsOnly": true
@@ -1701,7 +1651,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:29:42.594Z",
+      "crawledAt": "2026-12-17T12:50:36.812Z",
       "error": "ford.com exceeded 90000ms",
       "reachability": "ats-only",
       "atsOnly": true
@@ -1718,9 +1668,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt2.aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
-          "aspmx3.googlemail.com"
+          "aspmx3.googlemail.com",
+          "aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -1734,7 +1684,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:14.874Z",
+      "crawledAt": "2026-12-17T12:45:50.981Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1766,7 +1716,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:15.526Z",
+      "crawledAt": "2026-12-17T12:45:52.735Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1809,7 +1759,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:15.649Z",
+      "crawledAt": "2026-12-17T12:45:52.964Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -1822,7 +1772,17 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "dataiku.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 7
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -1842,10 +1802,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:15.848Z",
+      "crawledAt": "2026-12-17T12:45:53.562Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "alan": {
       "slug": "alan",
@@ -1875,7 +1835,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:16.811Z",
+      "crawledAt": "2026-12-17T12:45:53.860Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1912,7 +1872,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:17.418Z",
+      "crawledAt": "2026-12-17T12:45:54.082Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -1939,7 +1899,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:17.867Z",
+      "crawledAt": "2026-12-17T12:45:55.807Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -1980,7 +1940,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:18.682Z",
+      "crawledAt": "2026-12-17T12:45:56.560Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2025,7 +1985,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:19.057Z",
+      "crawledAt": "2026-12-17T12:45:57.314Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -2045,7 +2005,27 @@
           "evidence": "Published on browserstack.com careers/contact pages"
         }
       ],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "browserstack.com",
+        "patterns": [
+          {
+            "pattern": "{first}",
+            "share": 0.556,
+            "sampleSize": 5
+          },
+          {
+            "pattern": "{first}.{l}",
+            "share": 0.333,
+            "sampleSize": 3
+          },
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.111,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2070,7 +2050,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:03.831Z",
+      "crawledAt": "2026-12-17T12:48:55.743Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -2111,7 +2091,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:21.562Z",
+      "crawledAt": "2026-12-17T12:45:58.122Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -2144,7 +2124,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:22.077Z",
+      "crawledAt": "2026-12-17T12:45:59.160Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2169,7 +2149,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:23.211Z",
+      "crawledAt": "2026-12-17T12:46:00.156Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2212,7 +2192,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:24.781Z",
+      "crawledAt": "2026-12-17T12:46:00.325Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -2245,7 +2225,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:25.039Z",
+      "crawledAt": "2026-12-17T12:46:01.209Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2258,27 +2238,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "dlocal.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.333,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.333,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.333,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2298,10 +2258,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:25.094Z",
+      "crawledAt": "2026-12-17T12:46:01.493Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "andela": {
       "slug": "andela",
@@ -2339,7 +2299,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:25.311Z",
+      "crawledAt": "2026-12-17T12:46:01.533Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -2376,7 +2336,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:26.266Z",
+      "crawledAt": "2026-12-17T12:46:02.944Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -2418,7 +2378,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:26.393Z",
+      "crawledAt": "2026-12-17T12:46:03.898Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -2435,9 +2395,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt2.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt4.aspmx.l.google.com"
+          "alt4.aspmx.l.google.com",
+          "alt3.aspmx.l.google.com",
+          "alt1.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -2445,7 +2405,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:28.805Z",
+      "crawledAt": "2026-12-17T12:46:03.981Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2470,7 +2430,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:29.615Z",
+      "crawledAt": "2026-12-17T12:46:04.922Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2483,22 +2443,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "adyen.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 5
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt1.aspmx.l.google.com",
           "alt3.aspmx.l.google.com",
+          "alt4.aspmx.l.google.com",
           "aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -2523,10 +2473,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:31.042Z",
+      "crawledAt": "2026-12-17T12:46:06.042Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "mollie": {
       "slug": "mollie",
@@ -2540,9 +2490,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt1.aspmx.l.google.com",
-          "aspmx.l.google.com",
-          "aspmx3.googlemail.com"
+          "aspmx2.googlemail.com",
+          "alt2.aspmx.l.google.com",
+          "aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -2561,7 +2511,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:31.062Z",
+      "crawledAt": "2026-12-17T12:46:06.632Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2604,7 +2554,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:31.322Z",
+      "crawledAt": "2026-12-17T12:46:06.966Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2617,17 +2567,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "n26.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2641,10 +2581,10 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:31.811Z",
+      "crawledAt": "2026-12-17T12:46:07.840Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "celonis": {
       "slug": "celonis",
@@ -2659,7 +2599,7 @@
         "hasMx": true,
         "mx": [
           "aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
+          "aspmx3.googlemail.com",
           "aspmx2.googlemail.com"
         ],
         "hasSpf": true,
@@ -2674,7 +2614,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:33.322Z",
+      "crawledAt": "2026-12-17T12:46:07.841Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2699,15 +2639,9 @@
         "dmarcPolicy": null
       },
       "otherAddressCount": 0,
-      "publicRecords": [
-        {
-          "address": "dns@doctolib.fr",
-          "kind": "rdap",
-          "evidence": "RDAP technical entity for doctolib.fr (rdap.org)"
-        }
-      ],
+      "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:34.332Z",
+      "crawledAt": "2026-12-17T12:46:08.695Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2720,23 +2654,13 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "blablacar.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 9
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt3.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt2.aspmx.l.google.com",
+          "aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -2744,10 +2668,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:34.401Z",
+      "crawledAt": "2026-12-17T12:46:09.048Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "cabify": {
       "slug": "cabify",
@@ -2757,17 +2681,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "cabify.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2792,10 +2706,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:34.850Z",
+      "crawledAt": "2026-12-17T12:46:09.743Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "satispay": {
       "slug": "satispay",
@@ -2805,17 +2719,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "satispay.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 3
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2840,10 +2744,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:36.260Z",
+      "crawledAt": "2026-12-17T12:46:10.205Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "zego": {
       "slug": "zego",
@@ -2864,10 +2768,10 @@
         "hasSpf": true,
         "dmarcPolicy": null
       },
-      "otherAddressCount": 0,
+      "otherAddressCount": 4,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:38.412Z",
+      "crawledAt": "2026-12-17T12:46:12.613Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2880,17 +2784,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "swile.co",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2910,10 +2804,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:38.866Z",
+      "crawledAt": "2026-12-17T12:46:14.005Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "swiggy": {
       "slug": "swiggy",
@@ -2937,7 +2831,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:39.242Z",
+      "crawledAt": "2026-12-17T12:46:14.180Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -2950,17 +2844,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "grab.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -2980,10 +2864,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:41.159Z",
+      "crawledAt": "2026-12-17T12:46:14.334Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "goto-group": {
       "slug": "goto-group",
@@ -2997,9 +2881,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "alt3.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -3007,7 +2891,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:41.723Z",
+      "crawledAt": "2026-12-17T12:46:15.294Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3020,17 +2904,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "canva.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{l}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3055,10 +2929,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:41.881Z",
+      "crawledAt": "2026-12-17T12:46:16.143Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "paypay": {
       "slug": "paypay",
@@ -3082,7 +2956,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:42.263Z",
+      "crawledAt": "2026-12-17T12:46:16.696Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3120,7 +2994,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:43.977Z",
+      "crawledAt": "2026-12-17T12:46:20.116Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3153,7 +3027,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:44.047Z",
+      "crawledAt": "2026-12-17T12:46:21.852Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3166,17 +3040,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "tanium.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 3
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3195,10 +3059,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:46.256Z",
+      "crawledAt": "2026-12-17T12:46:22.360Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "agoda": {
       "slug": "agoda",
@@ -3226,7 +3090,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:46.631Z",
+      "crawledAt": "2026-12-17T12:46:22.637Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3239,22 +3103,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "mercari.com",
-        "patterns": [
-          {
-            "pattern": "{first}{last}",
-            "share": 0.5,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{f}{last}",
-            "share": 0.5,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3268,10 +3117,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:47.594Z",
+      "crawledAt": "2026-12-17T12:46:24.850Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "coupang": {
       "slug": "coupang",
@@ -3294,7 +3143,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:48.095Z",
+      "crawledAt": "2026-12-17T12:46:24.940Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3307,23 +3156,13 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "careem.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx3.googlemail.com",
-          "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt4.aspmx.l.google.com",
+          "alt3.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -3337,10 +3176,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:48.293Z",
+      "crawledAt": "2026-12-17T12:46:25.119Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "kavak": {
       "slug": "kavak",
@@ -3375,7 +3214,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:50.012Z",
+      "crawledAt": "2026-12-17T12:46:26.992Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3408,7 +3247,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:50.044Z",
+      "crawledAt": "2026-12-17T12:46:27.056Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3428,17 +3267,7 @@
           "evidence": "Published on palantir.com careers/contact pages"
         }
       ],
-      "emailPattern": {
-        "domain": "palantir.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 8
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3457,7 +3286,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:50.925Z",
+      "crawledAt": "2026-12-17T12:46:27.671Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -3470,27 +3299,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "spotify.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.5,
-            "sampleSize": 2
-          },
-          {
-            "pattern": "{first}{last}",
-            "share": 0.25,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{f}{l}",
-            "share": 0.25,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3510,10 +3319,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:51.166Z",
+      "crawledAt": "2026-12-17T12:46:27.845Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "wise": {
       "slug": "wise",
@@ -3543,7 +3352,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:52.241Z",
+      "crawledAt": "2026-12-17T12:46:27.997Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3576,7 +3385,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:54.167Z",
+      "crawledAt": "2026-12-17T12:46:28.628Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3609,7 +3418,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:55.373Z",
+      "crawledAt": "2026-12-17T12:46:29.957Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3652,7 +3461,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:55.848Z",
+      "crawledAt": "2026-12-17T12:46:29.998Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3695,7 +3504,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:55.889Z",
+      "crawledAt": "2026-12-17T12:46:30.164Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3733,7 +3542,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:56.635Z",
+      "crawledAt": "2026-12-17T12:46:31.778Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3746,7 +3555,17 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "cursor.com",
+        "patterns": [
+          {
+            "pattern": "{first}{last}",
+            "share": 1,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3760,10 +3579,10 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:57.694Z",
+      "crawledAt": "2026-12-17T12:46:31.945Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "harvey": {
       "slug": "harvey",
@@ -3777,9 +3596,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt3.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -3803,7 +3622,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:57.840Z",
+      "crawledAt": "2026-12-17T12:46:32.199Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3830,7 +3649,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:58.126Z",
+      "crawledAt": "2026-12-17T12:46:33.110Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3855,9 +3674,15 @@
         "dmarcPolicy": null
       },
       "otherAddressCount": 0,
-      "publicRecords": [],
+      "publicRecords": [
+        {
+          "address": "domains@cognition.ai",
+          "kind": "rdap",
+          "evidence": "RDAP registrant/technical/administrative entity for cognition.ai (rdap.org)"
+        }
+      ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:25:58.677Z",
+      "crawledAt": "2026-12-17T12:46:34.226Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3897,7 +3722,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:00.544Z",
+      "crawledAt": "2026-12-17T12:46:35.808Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -3930,7 +3755,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:00.912Z",
+      "crawledAt": "2026-12-17T12:46:37.048Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3948,8 +3773,8 @@
         "hasMx": true,
         "mx": [
           "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
-          "aspmx.l.google.com"
+          "alt4.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -3963,7 +3788,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:00.969Z",
+      "crawledAt": "2026-12-17T12:46:38.801Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -3983,7 +3808,22 @@
           "evidence": "Published on runwayml.com careers/contact pages"
         }
       ],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "runwayml.com",
+        "patterns": [
+          {
+            "pattern": "{first}",
+            "share": 0.667,
+            "sampleSize": 2
+          },
+          {
+            "pattern": "{f}{last}",
+            "share": 0.333,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -3997,7 +3837,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:01.107Z",
+      "crawledAt": "2026-12-17T12:46:40.321Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -4030,7 +3870,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:01.372Z",
+      "crawledAt": "2026-12-17T12:46:40.661Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4061,7 +3901,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:01.687Z",
+      "crawledAt": "2026-12-17T12:46:42.633Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4078,9 +3918,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt4.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "alt1.aspmx.l.google.com",
+          "aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4094,7 +3934,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:02.732Z",
+      "crawledAt": "2026-12-17T12:46:42.965Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4127,7 +3967,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:03.823Z",
+      "crawledAt": "2026-12-17T12:46:43.796Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4163,7 +4003,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:04.077Z",
+      "crawledAt": "2026-12-17T12:46:44.749Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4204,7 +4044,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:04.152Z",
+      "crawledAt": "2026-12-17T12:46:44.941Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4217,12 +4057,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "dell.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxb-00154901.gslb.pphosted.com",
-          "mxa-00154901.gslb.pphosted.com"
+          "mxa-00154901.gslb.pphosted.com",
+          "mxb-00154901.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4246,10 +4096,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:05.060Z",
+      "crawledAt": "2026-12-17T12:46:45.139Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "servicenow": {
       "slug": "servicenow",
@@ -4259,12 +4109,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "servicenow.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 3
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "us-smtp-inbound-2.mimecast.com",
-          "us-smtp-inbound-1.mimecast.com"
+          "us-smtp-inbound-1.mimecast.com",
+          "us-smtp-inbound-2.mimecast.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4272,10 +4132,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:05.101Z",
+      "crawledAt": "2026-12-17T12:46:45.190Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "bosch": {
       "slug": "bosch",
@@ -4297,7 +4157,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:13.652Z",
+      "crawledAt": "2026-12-17T12:48:11.992Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4340,7 +4200,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:05.432Z",
+      "crawledAt": "2026-12-17T12:46:47.324Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4372,7 +4232,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:07.479Z",
+      "crawledAt": "2026-12-17T12:46:48.816Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4542,7 +4402,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:07.630Z",
+      "crawledAt": "2026-12-17T12:46:49.285Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -4626,8 +4486,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxa-002a6301.gslb.pphosted.com",
-          "mxb-002a6301.gslb.pphosted.com"
+          "mxb-002a6301.gslb.pphosted.com",
+          "mxa-002a6301.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4635,7 +4495,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:07.680Z",
+      "crawledAt": "2026-12-17T12:46:50.176Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -4652,8 +4512,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx0b-001dcc01.pphosted.com",
-          "mx0a-001dcc01.pphosted.com"
+          "mx0a-001dcc01.pphosted.com",
+          "mx0b-001dcc01.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4667,7 +4527,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:08.951Z",
+      "crawledAt": "2026-12-17T12:46:51.220Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4703,7 +4563,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:09.163Z",
+      "crawledAt": "2026-12-17T12:46:51.656Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4728,7 +4588,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:11.294Z",
+      "crawledAt": "2026-12-17T12:46:52.652Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4741,12 +4601,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "target.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 5
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxa-0020ab02.gslb.pphosted.com",
-          "mxb-0020ab02.gslb.pphosted.com"
+          "mxb-0020ab02.gslb.pphosted.com",
+          "mxa-0020ab02.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -4765,10 +4635,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:12.601Z",
+      "crawledAt": "2026-12-17T12:46:53.977Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "boeing": {
       "slug": "boeing",
@@ -4806,7 +4676,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:12.832Z",
+      "crawledAt": "2026-12-17T12:46:54.973Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4833,7 +4703,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:13.118Z",
+      "crawledAt": "2026-12-17T12:46:55.429Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4866,7 +4736,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:13.338Z",
+      "crawledAt": "2026-12-17T12:46:55.477Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4893,7 +4763,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:13.511Z",
+      "crawledAt": "2026-12-17T12:46:56.227Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4916,7 +4786,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:14.541Z",
+      "crawledAt": "2026-12-17T12:46:56.895Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4954,7 +4824,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:14.650Z",
+      "crawledAt": "2026-12-17T12:46:57.838Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -4986,8 +4856,8 @@
           "evidence": "rua= in the _dmarc.magiceden.io TXT record (RFC 7489)"
         }
       ],
-      "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:15.458Z",
+      "robotsAllowsCareers": null,
+      "crawledAt": "2026-12-17T12:46:57.895Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5006,13 +4876,13 @@
         "mx": [
           "smtp.google.com"
         ],
-        "hasSpf": false,
+        "hasSpf": true,
         "dmarcPolicy": null
       },
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:15.737Z",
+      "crawledAt": "2026-12-17T12:46:58.843Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5039,7 +4909,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:16.100Z",
+      "crawledAt": "2026-12-17T12:46:58.943Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5056,9 +4926,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt4.aspmx.l.google.com",
+          "alt3.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -5066,7 +4936,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:16.438Z",
+      "crawledAt": "2026-12-17T12:46:59.179Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5091,7 +4961,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:16.965Z",
+      "crawledAt": "2026-12-17T12:46:59.379Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5106,17 +4976,15 @@
       "publishedContacts": [],
       "emailPattern": null,
       "mailPosture": {
-        "hasMx": true,
-        "mx": [
-          ""
-        ],
-        "hasSpf": true,
+        "hasMx": false,
+        "mx": [],
+        "hasSpf": false,
         "dmarcPolicy": null
       },
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:30.161Z",
+      "crawledAt": "2026-12-17T12:48:25.838Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5149,7 +5017,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:17.530Z",
+      "crawledAt": "2026-12-17T12:47:00.444Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5176,7 +5044,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:17.870Z",
+      "crawledAt": "2026-12-17T12:47:01.130Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5214,7 +5082,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:18.545Z",
+      "crawledAt": "2026-12-17T12:47:01.147Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5247,7 +5115,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:18.563Z",
+      "crawledAt": "2026-12-17T12:47:01.313Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5265,7 +5133,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:29:44.652Z",
+      "crawledAt": "2026-12-17T12:50:37.942Z",
       "error": "bybit.com exceeded 90000ms",
       "reachability": "ats-only",
       "atsOnly": true
@@ -5313,7 +5181,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:19.136Z",
+      "crawledAt": "2026-12-17T12:47:02.466Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -5339,7 +5207,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:19.204Z",
+      "crawledAt": "2026-12-17T12:47:02.527Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5372,7 +5240,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:20.450Z",
+      "crawledAt": "2026-12-17T12:47:03.208Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5419,7 +5287,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:20.717Z",
+      "crawledAt": "2026-12-17T12:47:04.229Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -5436,8 +5304,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "alt1.aspmx.l.google.com",
           "alt2.aspmx.l.google.com",
-          "aspmx.l.google.com",
           "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -5446,7 +5314,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:22.530Z",
+      "crawledAt": "2026-12-17T12:47:04.756Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5473,7 +5341,7 @@
       "otherAddressCount": 3,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:22.835Z",
+      "crawledAt": "2026-12-17T12:47:05.537Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5492,7 +5360,7 @@
           {
             "pattern": "{first}.{last}",
             "share": 1,
-            "sampleSize": 3
+            "sampleSize": 4
           }
         ],
         "observedFrom": "github-org-commits"
@@ -5514,7 +5382,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:22.836Z",
+      "crawledAt": "2026-12-17T12:47:05.653Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -5547,7 +5415,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:23.090Z",
+      "crawledAt": "2026-12-17T12:47:06.065Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5564,9 +5432,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
-          "alt3.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt1.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com",
+          "aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -5580,7 +5448,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:24.275Z",
+      "crawledAt": "2026-12-17T12:47:06.475Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5593,22 +5461,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "mystenlabs.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.5,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.5,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -5628,10 +5481,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:25.020Z",
+      "crawledAt": "2026-12-17T12:47:06.920Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "immutable": {
       "slug": "immutable",
@@ -5646,12 +5499,12 @@
         "patterns": [
           {
             "pattern": "{first}.{last}",
-            "share": 0.8,
-            "sampleSize": 4
+            "share": 0.833,
+            "sampleSize": 5
           },
           {
             "pattern": "{first}",
-            "share": 0.2,
+            "share": 0.167,
             "sampleSize": 1
           }
         ],
@@ -5676,7 +5529,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:25.337Z",
+      "crawledAt": "2026-12-17T12:47:08.195Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -5689,22 +5542,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "blockdaemon.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.833,
-            "sampleSize": 5
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.167,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -5724,10 +5562,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:25.851Z",
+      "crawledAt": "2026-12-17T12:47:10.047Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "ledger": {
       "slug": "ledger",
@@ -5757,7 +5595,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:26.339Z",
+      "crawledAt": "2026-12-17T12:47:10.281Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5774,9 +5612,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt2.aspmx.l.google.com",
+          "aspmx3.googlemail.com",
+          "alt1.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -5784,7 +5622,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:26.553Z",
+      "crawledAt": "2026-12-17T12:47:18.003Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5817,7 +5655,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:27.468Z",
+      "crawledAt": "2026-12-17T12:47:18.260Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5830,22 +5668,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "blackrock.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 3
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx0b-00162b01.pphosted.com",
           "mx0a-00162b01.pphosted.com",
+          "mxb-00162b01.gslb.pphosted.com",
           "mxa-00162b01.gslb.pphosted.com"
         ],
         "hasSpf": true,
@@ -5860,10 +5688,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:27.713Z",
+      "crawledAt": "2026-12-17T12:47:19.298Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "tether": {
       "slug": "tether",
@@ -5893,7 +5721,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:29.095Z",
+      "crawledAt": "2026-12-17T12:47:20.640Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5931,7 +5759,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:29.582Z",
+      "crawledAt": "2026-12-17T12:47:21.174Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -5972,7 +5800,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:29.912Z",
+      "crawledAt": "2026-12-17T12:47:21.741Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6005,7 +5833,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:30.688Z",
+      "crawledAt": "2026-12-17T12:47:22.547Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6038,7 +5866,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:31.035Z",
+      "crawledAt": "2026-12-17T12:47:23.036Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6051,17 +5879,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "openzeppelin.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -6081,10 +5899,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:31.626Z",
+      "crawledAt": "2026-12-17T12:47:23.319Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "trail-of-bits": {
       "slug": "trail-of-bits",
@@ -6094,17 +5912,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "trailofbits.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 5
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -6124,10 +5932,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:31.949Z",
+      "crawledAt": "2026-12-17T12:47:23.386Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "hackerone": {
       "slug": "hackerone",
@@ -6157,7 +5965,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:32.611Z",
+      "crawledAt": "2026-12-17T12:47:24.516Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6177,17 +5985,7 @@
           "evidence": "Published on bugcrowd.com careers/contact pages"
         }
       ],
-      "emailPattern": {
-        "domain": "bugcrowd.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 8
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -6201,7 +5999,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:33.992Z",
+      "crawledAt": "2026-12-17T12:47:24.931Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -6226,7 +6024,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:34.363Z",
+      "crawledAt": "2026-12-17T12:47:25.346Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6244,7 +6042,7 @@
         "hasMx": true,
         "mx": [
           "alt1.aspmx.l.google.com",
-          "aspmx3.googlemail.com",
+          "aspmx2.googlemail.com",
           "aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -6253,7 +6051,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:34.964Z",
+      "crawledAt": "2026-12-17T12:47:26.755Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6276,7 +6074,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:36.777Z",
+      "crawledAt": "2026-12-17T12:47:27.729Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6301,7 +6099,7 @@
       "otherAddressCount": 3,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:36.822Z",
+      "crawledAt": "2026-12-17T12:47:28.612Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6334,7 +6132,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:37.211Z",
+      "crawledAt": "2026-12-17T12:47:28.883Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6347,22 +6145,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "razorpay.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.833,
-            "sampleSize": 5
-          },
-          {
-            "pattern": "{last}.{first}",
-            "share": 0.167,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -6382,10 +6165,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:38.581Z",
+      "crawledAt": "2026-12-17T12:47:29.242Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "meesho": {
       "slug": "meesho",
@@ -6395,22 +6178,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "meesho.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 5
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt1.aspmx.l.google.com",
           "aspmx3.googlemail.com",
+          "aspmx.l.google.com",
           "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -6425,10 +6198,10 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:39.225Z",
+      "crawledAt": "2026-12-17T12:47:29.761Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "cred": {
       "slug": "cred",
@@ -6456,7 +6229,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:39.541Z",
+      "crawledAt": "2026-12-17T12:47:29.979Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6487,7 +6260,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:41.982Z",
+      "crawledAt": "2026-12-17T12:47:30.644Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6520,7 +6293,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:26:41.993Z",
+      "crawledAt": "2026-12-17T12:47:30.644Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6537,8 +6310,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "smtp.google.com",
           "mailstream-central.mxrecord.mx",
+          "mailstream-eu1.mxrecord.io",
           "mailstream-east.mxrecord.io"
         ],
         "hasSpf": true,
@@ -6553,7 +6326,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:42.817Z",
+      "crawledAt": "2026-12-17T12:47:33.658Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6570,9 +6343,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx2.hc4518-41.iphmx.com",
+          "mx2.hc497-45.ca.iphmx.com",
           "mx1.hc4518-41.iphmx.com",
-          "mx2.hc497-45.ca.iphmx.com"
+          "mx2.hc4518-41.iphmx.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -6586,7 +6359,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:06.087Z",
+      "crawledAt": "2026-12-17T12:48:59.176Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6618,7 +6391,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:43.126Z",
+      "crawledAt": "2026-12-17T12:47:38.784Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6631,22 +6404,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "stripe.com",
-        "patterns": [
-          {
-            "pattern": "{first}{last}",
-            "share": 0.75,
-            "sampleSize": 3
-          },
-          {
-            "pattern": "{f}{last}",
-            "share": 0.25,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -6657,7 +6415,7 @@
         "hasSpf": true,
         "dmarcPolicy": null
       },
-      "otherAddressCount": 1,
+      "otherAddressCount": 2,
       "publicRecords": [
         {
           "address": "dmarc-reports@stripe.com",
@@ -6671,10 +6429,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:45.459Z",
+      "crawledAt": "2026-12-17T12:47:41.261Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "figma": {
       "slug": "figma",
@@ -6708,7 +6466,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:45.488Z",
+      "crawledAt": "2026-12-17T12:47:42.147Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -6725,14 +6483,14 @@
         "domain": "cloudflare.com",
         "patterns": [
           {
-            "pattern": "{first}",
-            "share": 0.5,
+            "pattern": "{f}{last}",
+            "share": 0.6,
             "sampleSize": 3
           },
           {
-            "pattern": "{f}{last}",
-            "share": 0.5,
-            "sampleSize": 3
+            "pattern": "{first}",
+            "share": 0.4,
+            "sampleSize": 2
           }
         ],
         "observedFrom": "github-org-commits"
@@ -6761,7 +6519,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:48.627Z",
+      "crawledAt": "2026-12-17T12:47:43.501Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -6778,9 +6536,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxa-00191d01.gslb.pphosted.com",
-          "mx0b-00191d01.pphosted.com",
-          "mx0a-00191d01.pphosted.com"
+          "mxb-00191d01.gslb.pphosted.com",
+          "mx0a-00191d01.pphosted.com",
+          "mxa-00191d01.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -6794,7 +6552,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:08.449Z",
+      "crawledAt": "2026-12-17T12:49:01.612Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6832,7 +6590,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:48.781Z",
+      "crawledAt": "2026-12-17T12:47:44.255Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6870,7 +6628,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:48.934Z",
+      "crawledAt": "2026-12-17T12:47:46.516Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -6910,7 +6668,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:50.067Z",
+      "crawledAt": "2026-12-17T12:47:46.787Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -6968,7 +6726,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:50.361Z",
+      "crawledAt": "2026-12-17T12:47:46.956Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -7021,7 +6779,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:51.128Z",
+      "crawledAt": "2026-12-17T12:47:48.529Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -7054,7 +6812,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:52.237Z",
+      "crawledAt": "2026-12-17T12:47:48.803Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7081,7 +6839,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:26:52.416Z",
+      "crawledAt": "2026-12-17T12:47:49.123Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7099,8 +6857,13 @@
         "patterns": [
           {
             "pattern": "{first}",
-            "share": 1,
+            "share": 0.875,
             "sampleSize": 7
+          },
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.125,
+            "sampleSize": 1
           }
         ],
         "observedFrom": "github-org-commits"
@@ -7124,7 +6887,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:52.514Z",
+      "crawledAt": "2026-12-17T12:47:49.169Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -7147,7 +6910,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:53.001Z",
+      "crawledAt": "2026-12-17T12:47:51.533Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7180,7 +6943,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:53.092Z",
+      "crawledAt": "2026-12-17T12:47:51.720Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7193,7 +6956,27 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "posthog.com",
+        "patterns": [
+          {
+            "pattern": "{first}",
+            "share": 0.5,
+            "sampleSize": 6
+          },
+          {
+            "pattern": "{first}.{l}",
+            "share": 0.417,
+            "sampleSize": 5
+          },
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.083,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -7213,10 +6996,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:54.744Z",
+      "crawledAt": "2026-12-17T12:47:52.128Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "clickhouse": {
       "slug": "clickhouse",
@@ -7226,7 +7009,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "clickhouse.com",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.833,
+            "sampleSize": 5
+          },
+          {
+            "pattern": "{first}",
+            "share": 0.167,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -7251,10 +7049,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:55.052Z",
+      "crawledAt": "2026-12-17T12:47:52.378Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "elevenlabs": {
       "slug": "elevenlabs",
@@ -7268,8 +7066,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt2.aspmx.l.google.com",
           "aspmx.l.google.com",
+          "alt3.aspmx.l.google.com",
           "alt1.aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -7284,7 +7082,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:55.073Z",
+      "crawledAt": "2026-12-17T12:47:53.094Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7443,7 +7241,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:55.276Z",
+      "crawledAt": "2026-12-17T12:47:53.361Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -7632,7 +7430,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:55.603Z",
+      "crawledAt": "2026-12-17T12:47:55.184Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -7649,8 +7447,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mx1.tripmail.geo.ctripgslb.net",
-          "mx2.tripmail.geo.ctripgslb.net"
+          "mx2.tripmail.geo.ctripgslb.net",
+          "mx1.tripmail.geo.ctripgslb.net"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -7669,7 +7467,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:57.388Z",
+      "crawledAt": "2026-12-17T12:47:55.385Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -7786,7 +7584,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:57.412Z",
+      "crawledAt": "2026-12-17T12:47:55.397Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -7916,7 +7714,7 @@
         "mx": [
           "mxa-00004003.gslb.pphosted.com",
           "mx0a-00004003.pphosted.com",
-          "mx0b-00004003.pphosted.com"
+          "mxb-00004003.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -7935,7 +7733,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:57.463Z",
+      "crawledAt": "2026-12-17T12:47:55.679Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8031,7 +7829,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:29:50.562Z",
+      "crawledAt": "2026-12-17T12:50:39.850Z",
       "error": "morganstanley.com exceeded 90000ms",
       "reachability": "named",
       "atsOnly": false
@@ -8137,8 +7935,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "smtp14.db.com",
           "smtp13.db.com",
-          "smtp24.db.com",
           "smtp15.db.com"
         ],
         "hasSpf": true,
@@ -8158,7 +7956,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:57.616Z",
+      "crawledAt": "2026-12-17T12:47:55.884Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8231,8 +8029,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxb-00146204.gslb.pphosted.com",
-          "mxa-00146204.gslb.pphosted.com"
+          "mxa-00146204.gslb.pphosted.com",
+          "mxb-00146204.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -8246,7 +8044,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:26:59.359Z",
+      "crawledAt": "2026-12-17T12:47:59.267Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8331,7 +8129,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:02.726Z",
+      "crawledAt": "2026-12-17T12:47:59.589Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8402,7 +8200,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:02.757Z",
+      "crawledAt": "2026-12-17T12:47:59.596Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8527,7 +8325,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:02.967Z",
+      "crawledAt": "2026-12-17T12:47:59.603Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8663,7 +8461,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:03.168Z",
+      "crawledAt": "2026-12-17T12:48:01.192Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8799,7 +8597,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:04.440Z",
+      "crawledAt": "2026-12-17T12:48:02.197Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8892,7 +8690,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:05.613Z",
+      "crawledAt": "2026-12-17T12:48:04.010Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -8924,7 +8722,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:14.634Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9155,7 +8953,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:07.121Z",
+      "crawledAt": "2026-12-17T12:48:04.152Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -9181,7 +8979,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:07.372Z",
+      "crawledAt": "2026-12-17T12:48:05.466Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9207,7 +9005,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:07.965Z",
+      "crawledAt": "2026-12-17T12:48:06.768Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9232,7 +9030,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:10.239Z",
+      "crawledAt": "2026-12-17T12:48:07.059Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9259,7 +9057,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:10.714Z",
+      "crawledAt": "2026-12-17T12:48:08.728Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9304,7 +9102,7 @@
       "otherAddressCount": 6,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:13.387Z",
+      "crawledAt": "2026-12-17T12:48:11.036Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -9335,8 +9133,8 @@
           "evidence": "rua= in the _dmarc.squarepoint-capital.com TXT record (RFC 7489)"
         }
       ],
-      "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:13.816Z",
+      "robotsAllowsCareers": true,
+      "crawledAt": "2026-12-17T12:48:12.497Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9363,7 +9161,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:13.852Z",
+      "crawledAt": "2026-12-17T12:48:12.734Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9395,7 +9193,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:14.912Z",
+      "crawledAt": "2026-12-17T12:48:13.185Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9421,7 +9219,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:15.276Z",
+      "crawledAt": "2026-12-17T12:48:13.296Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9461,7 +9259,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:15.807Z",
+      "crawledAt": "2026-12-17T12:48:14.236Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -9493,7 +9291,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:17.073Z",
+      "crawledAt": "2026-12-17T12:48:14.717Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -9529,7 +9327,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:17.903Z",
+      "crawledAt": "2026-12-17T12:48:17.002Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9542,7 +9340,22 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "microsoft.com",
+        "patterns": [
+          {
+            "pattern": "{last}{first}",
+            "share": 0.5,
+            "sampleSize": 1
+          },
+          {
+            "pattern": "{first}{last}",
+            "share": 0.5,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -9570,10 +9383,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:08.708Z",
+      "crawledAt": "2026-12-17T12:49:02.589Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "nvidia": {
       "slug": "nvidia",
@@ -9583,7 +9396,17 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "nvidia.com",
+        "patterns": [
+          {
+            "pattern": "{f}{last}",
+            "share": 1,
+            "sampleSize": 12
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -9601,10 +9424,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:04.818Z",
+      "crawledAt": "2026-12-17T12:48:57.403Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "hsbc": {
       "slug": "hsbc",
@@ -9703,17 +9526,7 @@
       ],
       "recruiterCount": 8,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "hsbc.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -9732,7 +9545,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:22.052Z",
+      "crawledAt": "2026-12-17T12:48:19.342Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -9750,7 +9563,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:30:34.859Z",
+      "crawledAt": "2026-12-17T12:51:29.301Z",
       "error": "hpe.com exceeded 90000ms",
       "reachability": "ats-only",
       "atsOnly": true
@@ -9763,17 +9576,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "oracle.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 18
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -9792,10 +9595,10 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:22.305Z",
+      "crawledAt": "2026-12-17T12:48:21.159Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "netflix": {
       "slug": "netflix",
@@ -9805,17 +9608,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "netflix.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 7
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -9835,10 +9628,10 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:27:22.825Z",
+      "crawledAt": "2026-12-17T12:48:21.561Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "bayer": {
       "slug": "bayer",
@@ -9860,7 +9653,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:23.652Z",
+      "crawledAt": "2026-12-17T12:48:22.071Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -9973,17 +9766,7 @@
       ],
       "recruiterCount": 9,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "paypal.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 2
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10002,7 +9785,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:25.462Z",
+      "crawledAt": "2026-12-17T12:48:22.125Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -10082,23 +9865,13 @@
       ],
       "recruiterCount": 6,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "mastercard.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "mc.smtp.1.mastercard.com",
           "mxb-00078002.gslb.pphosted.com",
-          "mxa-00078002.gslb.pphosted.com",
-          "mc.smtp.2.mastercard.com"
+          "mxa-00078002.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10112,7 +9885,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:25.728Z",
+      "crawledAt": "2026-12-17T12:48:22.885Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -10186,8 +9959,8 @@
         "hasMx": true,
         "mx": [
           "portal2i.visa.com",
-          "portal3i.visa.com",
-          "portal4i.visa.com"
+          "portal1i.visa.com",
+          "portal3i.visa.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10195,7 +9968,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:27.604Z",
+      "crawledAt": "2026-12-17T12:48:23.372Z",
       "error": null,
       "reachability": "named",
       "atsOnly": false
@@ -10241,7 +10014,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:29.276Z",
+      "crawledAt": "2026-12-17T12:48:24.949Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10260,7 +10033,7 @@
         "mx": [
           "mxa-001ee601.gslb.pphosted.com",
           "mxb-001ee601.gslb.pphosted.com",
-          "mx3.workday.com"
+          "mx0a-001ee601.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10274,7 +10047,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:29.442Z",
+      "crawledAt": "2026-12-17T12:48:25.348Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10307,7 +10080,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:29.628Z",
+      "crawledAt": "2026-12-17T12:48:25.676Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10320,17 +10093,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "mongodb.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 17
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10350,10 +10113,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:30.931Z",
+      "crawledAt": "2026-12-17T12:48:26.225Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "elastic": {
       "slug": "elastic",
@@ -10363,27 +10126,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "elastic.co",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.889,
-            "sampleSize": 16
-          },
-          {
-            "pattern": "{f}{last}",
-            "share": 0.056,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.056,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10403,10 +10146,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:32.310Z",
+      "crawledAt": "2026-12-17T12:48:26.885Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "zscaler": {
       "slug": "zscaler",
@@ -10416,22 +10159,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "zscaler.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 3
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt1.aspmx.l.google.com",
           "aspmx.l.google.com",
+          "aspmx3.googlemail.com",
           "aspmx2.googlemail.com"
         ],
         "hasSpf": true,
@@ -10446,10 +10179,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:32.340Z",
+      "crawledAt": "2026-12-17T12:48:28.620Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "crowdstrike": {
       "slug": "crowdstrike",
@@ -10466,22 +10199,12 @@
           "evidence": "Published on crowdstrike.com careers/contact pages"
         }
       ],
-      "emailPattern": {
-        "domain": "crowdstrike.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 6
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxb-00206402.gslb.pphosted.com",
-          "mxa-00206402.gslb.pphosted.com"
+          "mxa-00206402.gslb.pphosted.com",
+          "mxb-00206402.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10500,7 +10223,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:34.150Z",
+      "crawledAt": "2026-12-17T12:48:29.161Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -10513,27 +10236,12 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "okta.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.9,
-            "sampleSize": 9
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "mxb-00553301.gslb.pphosted.com",
-          "mxa-00553301.gslb.pphosted.com"
+          "mxa-00553301.gslb.pphosted.com",
+          "mxb-00553301.gslb.pphosted.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10552,10 +10260,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:35.533Z",
+      "crawledAt": "2026-12-17T12:48:29.578Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "fastly": {
       "slug": "fastly",
@@ -10565,28 +10273,13 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "fastly.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.833,
-            "sampleSize": 5
-          },
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.167,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt2.aspmx.l.google.com",
-          "aspmx2.googlemail.com",
-          "aspmx.l.google.com"
+          "aspmx3.googlemail.com",
+          "aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -10605,10 +10298,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:35.635Z",
+      "crawledAt": "2026-12-17T12:48:30.148Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "pagerduty": {
       "slug": "pagerduty",
@@ -10618,22 +10311,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "pagerduty.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 0.667,
-            "sampleSize": 2
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.333,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10653,10 +10331,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:37.246Z",
+      "crawledAt": "2026-12-17T12:48:30.560Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "amplitude": {
       "slug": "amplitude",
@@ -10666,17 +10344,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "amplitude.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 10
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10701,10 +10369,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:39.886Z",
+      "crawledAt": "2026-12-17T12:48:32.439Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "confluent": {
       "slug": "confluent",
@@ -10733,7 +10401,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:40.269Z",
+      "crawledAt": "2026-12-17T12:48:32.889Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10746,17 +10414,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "grafana.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 8
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10781,10 +10439,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:40.277Z",
+      "crawledAt": "2026-12-17T12:48:33.386Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "temporal": {
       "slug": "temporal",
@@ -10814,7 +10472,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:40.446Z",
+      "crawledAt": "2026-12-17T12:48:33.567Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10827,22 +10485,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "vercel.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.8,
-            "sampleSize": 4
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.2,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10862,10 +10505,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:41.356Z",
+      "crawledAt": "2026-12-17T12:48:33.656Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "fivetran": {
       "slug": "fivetran",
@@ -10875,17 +10518,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "fivetran.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10905,10 +10538,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:42.313Z",
+      "crawledAt": "2026-12-17T12:48:35.130Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "airbyte": {
       "slug": "airbyte",
@@ -10932,7 +10565,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:43.332Z",
+      "crawledAt": "2026-12-17T12:48:35.372Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -10945,17 +10578,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "launchdarkly.com",
-        "patterns": [
-          {
-            "pattern": "{f}{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -10969,10 +10592,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:44.045Z",
+      "crawledAt": "2026-12-17T12:48:36.332Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "mixpanel": {
       "slug": "mixpanel",
@@ -10982,28 +10605,13 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "mixpanel.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.8,
-            "sampleSize": 4
-          },
-          {
-            "pattern": "{first}",
-            "share": 0.2,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt1.aspmx.l.google.com",
           "alt2.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "alt4.aspmx.l.google.com",
+          "alt1.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -11027,10 +10635,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:44.536Z",
+      "crawledAt": "2026-12-17T12:48:36.587Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "1password": {
       "slug": "1password",
@@ -11065,7 +10673,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:46.624Z",
+      "crawledAt": "2026-12-17T12:48:36.669Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11108,7 +10716,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:46.681Z",
+      "crawledAt": "2026-12-17T12:48:37.421Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11121,27 +10729,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "duolingo.com",
-        "patterns": [
-          {
-            "pattern": "{first}",
-            "share": 0.667,
-            "sampleSize": 4
-          },
-          {
-            "pattern": "{first}.{last}",
-            "share": 0.167,
-            "sampleSize": 1
-          },
-          {
-            "pattern": "{f}{last}",
-            "share": 0.167,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -11161,10 +10749,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:48.835Z",
+      "crawledAt": "2026-12-17T12:48:39.874Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "chime": {
       "slug": "chime",
@@ -11174,17 +10762,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "chime.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 4
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -11198,10 +10776,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:50.089Z",
+      "crawledAt": "2026-12-17T12:48:40.497Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "circle": {
       "slug": "circle",
@@ -11237,7 +10815,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:50.853Z",
+      "crawledAt": "2026-12-17T12:48:41.907Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -11274,7 +10852,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:51.795Z",
+      "crawledAt": "2026-12-17T12:48:42.140Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11301,7 +10879,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:51.812Z",
+      "crawledAt": "2026-12-17T12:48:42.592Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11314,17 +10892,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "gusto.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 3
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -11337,11 +10905,11 @@
       },
       "otherAddressCount": 0,
       "publicRecords": [],
-      "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:27:52.021Z",
+      "robotsAllowsCareers": true,
+      "crawledAt": "2026-12-17T12:48:45.782Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "carta": {
       "slug": "carta",
@@ -11351,17 +10919,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "carta.com",
-        "patterns": [
-          {
-            "pattern": "{first}.{last}",
-            "share": 1,
-            "sampleSize": 2
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -11372,7 +10930,7 @@
         "hasSpf": true,
         "dmarcPolicy": null
       },
-      "otherAddressCount": 1,
+      "otherAddressCount": 0,
       "publicRecords": [
         {
           "address": "dmarc-reports@carta.com",
@@ -11381,10 +10939,10 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:53.991Z",
+      "crawledAt": "2026-12-17T12:48:45.957Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "betterment": {
       "slug": "betterment",
@@ -11398,9 +10956,7 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "smtp.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -11408,7 +10964,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:54.257Z",
+      "crawledAt": "2026-12-17T12:48:47.017Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11442,7 +10998,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:54.736Z",
+      "crawledAt": "2026-12-17T12:48:47.462Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -11474,7 +11030,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:55.446Z",
+      "crawledAt": "2026-12-17T12:48:48.002Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11508,7 +11064,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:55.623Z",
+      "crawledAt": "2026-12-17T12:48:50.033Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -11534,7 +11090,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:14.635Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11570,7 +11126,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:14.635Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11588,13 +11144,13 @@
         "patterns": [
           {
             "pattern": "{f}{last}",
-            "share": 0.767,
-            "sampleSize": 23
+            "share": 0.912,
+            "sampleSize": 31
           },
           {
             "pattern": "{first}{last}",
-            "share": 0.233,
-            "sampleSize": 7
+            "share": 0.088,
+            "sampleSize": 3
           }
         ],
         "observedFrom": "github-org-commits"
@@ -11602,9 +11158,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "ASPMX2.GOOGLEMAIL.com",
-          "ALT2.ASPMX.L.GOOGLE.com",
-          "ALT1.ASPMX.L.GOOGLE.com"
+          "ALT1.ASPMX.L.GOOGLE.com",
+          "ASPMX3.GOOGLEMAIL.com",
+          "ASPMX2.GOOGLEMAIL.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -11618,7 +11174,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:14.635Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -11643,7 +11199,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:14.635Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11686,7 +11242,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:14.635Z",
+      "crawledAt": "2026-12-17T12:43:35.671Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11726,7 +11282,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:16.429Z",
+      "crawledAt": "2026-12-17T12:43:37.694Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -11759,15 +11315,10 @@
           "address": "dmarc_ruf@d-matrix.ai",
           "kind": "dmarc",
           "evidence": "ruf= in the _dmarc.d-matrix.ai TXT record (RFC 7489)"
-        },
-        {
-          "address": "domains@d-matrix.ai",
-          "kind": "rdap",
-          "evidence": "RDAP technical entity for d-matrix.ai (rdap.org)"
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:16.753Z",
+      "crawledAt": "2026-12-17T12:43:37.835Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11800,7 +11351,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:17.901Z",
+      "crawledAt": "2026-12-17T12:43:39.077Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11848,7 +11399,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:19.207Z",
+      "crawledAt": "2026-12-17T12:43:40.381Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -11867,7 +11418,7 @@
           {
             "pattern": "{f}{last}",
             "share": 1,
-            "sampleSize": 11
+            "sampleSize": 12
           }
         ],
         "observedFrom": "github-org-commits"
@@ -11884,7 +11435,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:19.816Z",
+      "crawledAt": "2026-12-17T12:43:40.548Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -11911,7 +11462,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:19.989Z",
+      "crawledAt": "2026-12-17T12:43:40.779Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11942,7 +11493,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:21.085Z",
+      "crawledAt": "2026-12-17T12:43:42.179Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -11961,7 +11512,7 @@
           {
             "pattern": "{first}.{last}",
             "share": 1,
-            "sampleSize": 1
+            "sampleSize": 2
           }
         ],
         "observedFrom": "github-org-commits"
@@ -11990,7 +11541,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:22.464Z",
+      "crawledAt": "2026-12-17T12:43:43.131Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -12016,8 +11567,8 @@
       },
       "otherAddressCount": 0,
       "publicRecords": [],
-      "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:23.760Z",
+      "robotsAllowsCareers": true,
+      "crawledAt": "2026-12-17T12:43:44.329Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12050,7 +11601,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:23.797Z",
+      "crawledAt": "2026-12-17T12:43:44.370Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12088,7 +11639,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:24.045Z",
+      "crawledAt": "2026-12-17T12:43:45.961Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12115,7 +11666,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:25.336Z",
+      "crawledAt": "2026-12-17T12:43:46.065Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12140,7 +11691,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:25.656Z",
+      "crawledAt": "2026-12-17T12:43:46.791Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12171,7 +11722,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:26.360Z",
+      "crawledAt": "2026-12-17T12:43:46.820Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12196,7 +11747,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:27.007Z",
+      "crawledAt": "2026-12-17T12:43:47.146Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12234,7 +11785,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:27.493Z",
+      "crawledAt": "2026-12-17T12:43:47.314Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12251,9 +11802,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt4.aspmx.l.google.com",
           "alt1.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com"
+          "alt2.aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -12267,7 +11818,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:27.516Z",
+      "crawledAt": "2026-12-17T12:43:47.904Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12300,7 +11851,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:27.991Z",
+      "crawledAt": "2026-12-17T12:43:48.247Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12338,7 +11889,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:29.104Z",
+      "crawledAt": "2026-12-17T12:43:48.348Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12370,7 +11921,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:29.823Z",
+      "crawledAt": "2026-12-17T12:43:48.927Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -12403,7 +11954,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:30.032Z",
+      "crawledAt": "2026-12-17T12:43:49.632Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12436,7 +11987,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:31.604Z",
+      "crawledAt": "2026-12-17T12:43:52.073Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12469,7 +12020,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:31.911Z",
+      "crawledAt": "2026-12-17T12:43:58.158Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12502,7 +12053,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:31.982Z",
+      "crawledAt": "2026-12-17T12:43:59.736Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12533,7 +12084,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:32.669Z",
+      "crawledAt": "2026-12-17T12:44:00.264Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12560,7 +12111,7 @@
       "otherAddressCount": 3,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:33.181Z",
+      "crawledAt": "2026-12-17T12:44:01.052Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12584,7 +12135,7 @@
         "hasSpf": true,
         "dmarcPolicy": null
       },
-      "otherAddressCount": 0,
+      "otherAddressCount": 1,
       "publicRecords": [
         {
           "address": "dmarc-reports@hex.tech",
@@ -12592,8 +12143,8 @@
           "evidence": "rua= in the _dmarc.hex.tech TXT record (RFC 7489)"
         }
       ],
-      "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:34.530Z",
+      "robotsAllowsCareers": true,
+      "crawledAt": "2026-12-17T12:44:01.125Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12619,7 +12170,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:34.693Z",
+      "crawledAt": "2026-12-17T12:44:03.834Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12650,7 +12201,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:35.419Z",
+      "crawledAt": "2026-12-17T12:44:03.887Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12674,7 +12225,7 @@
         "hasSpf": true,
         "dmarcPolicy": null
       },
-      "otherAddressCount": 0,
+      "otherAddressCount": 2,
       "publicRecords": [
         {
           "address": "inbox-dmarc-reports@chaidiscovery.com",
@@ -12683,7 +12234,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:35.441Z",
+      "crawledAt": "2026-12-17T12:44:04.440Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12700,9 +12251,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx3.googlemail.com",
-          "alt2.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "aspmx2.googlemail.com",
+          "alt1.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -12710,7 +12261,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:35.654Z",
+      "crawledAt": "2026-12-17T12:44:10.875Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12743,7 +12294,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:37.428Z",
+      "crawledAt": "2026-12-17T12:44:11.992Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12760,9 +12311,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt3.aspmx.l.google.com",
-          "aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt1.aspmx.l.google.com",
+          "ms41818301.msv1.invalid",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -12781,7 +12332,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:37.836Z",
+      "crawledAt": "2026-12-17T12:44:15.210Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12824,7 +12375,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:39.773Z",
+      "crawledAt": "2026-12-17T12:44:15.362Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -12851,7 +12402,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:41.185Z",
+      "crawledAt": "2026-12-17T12:44:16.602Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12884,7 +12435,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:41.910Z",
+      "crawledAt": "2026-12-17T12:44:24.691Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12917,7 +12468,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:43.762Z",
+      "crawledAt": "2026-12-17T12:44:24.854Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12950,7 +12501,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:44.014Z",
+      "crawledAt": "2026-12-17T12:44:26.724Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -12965,15 +12516,17 @@
       "publishedContacts": [],
       "emailPattern": null,
       "mailPosture": {
-        "hasMx": false,
-        "mx": [],
+        "hasMx": true,
+        "mx": [
+          "smtp.google.com"
+        ],
         "hasSpf": true,
         "dmarcPolicy": null
       },
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:44.270Z",
+      "crawledAt": "2026-12-17T12:44:27.971Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13000,7 +12553,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:44.713Z",
+      "crawledAt": "2026-12-17T12:44:28.597Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13042,7 +12595,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:45.879Z",
+      "crawledAt": "2026-12-17T12:44:28.742Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13069,7 +12622,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:46.366Z",
+      "crawledAt": "2026-12-17T12:44:29.240Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13096,7 +12649,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:46.699Z",
+      "crawledAt": "2026-12-17T12:44:29.851Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13134,7 +12687,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:46.872Z",
+      "crawledAt": "2026-12-17T12:44:30.137Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13171,7 +12724,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:47.578Z",
+      "crawledAt": "2026-12-17T12:44:31.149Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13207,7 +12760,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:48.612Z",
+      "crawledAt": "2026-12-17T12:44:31.553Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13224,14 +12777,14 @@
         "domain": "descope.com",
         "patterns": [
           {
-            "pattern": "{first}.{last}",
-            "share": 0.75,
-            "sampleSize": 3
+            "pattern": "{first}",
+            "share": 0.571,
+            "sampleSize": 4
           },
           {
-            "pattern": "{first}",
-            "share": 0.25,
-            "sampleSize": 1
+            "pattern": "{first}.{last}",
+            "share": 0.429,
+            "sampleSize": 3
           }
         ],
         "observedFrom": "github-org-commits"
@@ -13260,7 +12813,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:48.823Z",
+      "crawledAt": "2026-12-17T12:44:31.582Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13277,9 +12830,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt3.aspmx.l.google.com",
+          "aspmx.l.google.com",
           "alt4.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt3.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -13287,7 +12840,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:50.045Z",
+      "crawledAt": "2026-12-17T12:44:32.739Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13314,7 +12867,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:50.075Z",
+      "crawledAt": "2026-12-17T12:44:33.399Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13352,7 +12905,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:51.359Z",
+      "crawledAt": "2026-12-17T12:44:34.444Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13369,12 +12922,12 @@
         "domain": "deepnote.com",
         "patterns": [
           {
-            "pattern": "{first}.{last}",
+            "pattern": "{first}",
             "share": 0.5,
             "sampleSize": 1
           },
           {
-            "pattern": "{first}",
+            "pattern": "{first}.{last}",
             "share": 0.5,
             "sampleSize": 1
           }
@@ -13405,7 +12958,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:51.801Z",
+      "crawledAt": "2026-12-17T12:44:34.649Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13423,13 +12976,13 @@
         "patterns": [
           {
             "pattern": "{first}",
-            "share": 0.833,
-            "sampleSize": 5
+            "share": 0.667,
+            "sampleSize": 4
           },
           {
             "pattern": "{first}.{last}",
-            "share": 0.167,
-            "sampleSize": 1
+            "share": 0.333,
+            "sampleSize": 2
           }
         ],
         "observedFrom": "github-org-commits"
@@ -13447,7 +13000,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:52.908Z",
+      "crawledAt": "2026-12-17T12:44:35.776Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13472,7 +13025,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:53.010Z",
+      "crawledAt": "2026-12-17T12:44:36.751Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13503,7 +13056,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:53.173Z",
+      "crawledAt": "2026-12-17T12:44:37.105Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13534,7 +13087,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:53.616Z",
+      "crawledAt": "2026-12-17T12:44:37.809Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13558,8 +13111,8 @@
       },
       "otherAddressCount": 0,
       "publicRecords": [],
-      "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:54.867Z",
+      "robotsAllowsCareers": true,
+      "crawledAt": "2026-12-17T12:44:38.294Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13582,7 +13135,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:25:00.016Z",
+      "crawledAt": "2026-12-17T12:45:34.940Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13613,7 +13166,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:23:55.243Z",
+      "crawledAt": "2026-12-17T12:44:38.944Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13632,7 +13185,7 @@
           {
             "pattern": "{f}{last}",
             "share": 1,
-            "sampleSize": 7
+            "sampleSize": 6
           }
         ],
         "observedFrom": "github-org-commits"
@@ -13654,7 +13207,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:55.620Z",
+      "crawledAt": "2026-12-17T12:44:39.325Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13681,7 +13234,7 @@
       "otherAddressCount": 4,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:55.921Z",
+      "crawledAt": "2026-12-17T12:44:39.848Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13729,7 +13282,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:57.726Z",
+      "crawledAt": "2026-12-17T12:44:41.525Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13762,7 +13315,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:58.152Z",
+      "crawledAt": "2026-12-17T12:44:42.271Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13780,8 +13333,8 @@
         "hasMx": true,
         "mx": [
           "alt4.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "aspmx.l.google.com",
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -13795,7 +13348,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:23:59.443Z",
+      "crawledAt": "2026-12-17T12:44:43.625Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13822,7 +13375,7 @@
       "otherAddressCount": 6,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:01.152Z",
+      "crawledAt": "2026-12-17T12:44:44.903Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13859,7 +13412,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:01.344Z",
+      "crawledAt": "2026-12-17T12:44:46.179Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -13876,9 +13429,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "alt4.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com"
+          "alt3.aspmx.l.google.com",
+          "alt2.aspmx.l.google.com",
+          "alt1.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -13886,7 +13439,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:02.567Z",
+      "crawledAt": "2026-12-17T12:44:47.151Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13913,7 +13466,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:03.375Z",
+      "crawledAt": "2026-12-17T12:44:48.094Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13944,7 +13497,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:03.721Z",
+      "crawledAt": "2026-12-17T12:44:48.633Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -13981,7 +13534,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:04.351Z",
+      "crawledAt": "2026-12-17T12:44:49.749Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14014,7 +13567,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:05.694Z",
+      "crawledAt": "2026-12-17T12:48:57.951Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14027,17 +13580,7 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": {
-        "domain": "column.com",
-        "patterns": [
-          {
-            "pattern": "{first}",
-            "share": 1,
-            "sampleSize": 1
-          }
-        ],
-        "observedFrom": "github-org-commits"
-      },
+      "emailPattern": null,
       "mailPosture": {
         "hasMx": true,
         "mx": [
@@ -14051,10 +13594,10 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:05.020Z",
+      "crawledAt": "2026-12-17T12:44:50.124Z",
       "error": null,
-      "reachability": "pattern",
-      "atsOnly": false
+      "reachability": "ats-only",
+      "atsOnly": true
     },
     "unit-finance": {
       "slug": "unit-finance",
@@ -14084,7 +13627,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:06.574Z",
+      "crawledAt": "2026-12-17T12:44:51.315Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14137,7 +13680,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:08.157Z",
+      "crawledAt": "2026-12-17T12:44:51.448Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14175,7 +13718,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:08.935Z",
+      "crawledAt": "2026-12-17T12:44:53.565Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14192,9 +13735,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "alt4.aspmx.l.google.com",
           "alt3.aspmx.l.google.com",
-          "alt2.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -14208,7 +13751,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:09.377Z",
+      "crawledAt": "2026-12-17T12:44:54.680Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14241,7 +13784,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:10.582Z",
+      "crawledAt": "2026-12-17T12:44:54.853Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14278,7 +13821,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:11.474Z",
+      "crawledAt": "2026-12-17T12:44:55.102Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14316,7 +13859,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:11.543Z",
+      "crawledAt": "2026-12-17T12:44:55.436Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14349,7 +13892,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:12.124Z",
+      "crawledAt": "2026-12-17T12:44:55.862Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14366,9 +13909,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx2.googlemail.com",
-          "alt2.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "aspmx3.googlemail.com",
+          "alt1.aspmx.l.google.com",
+          "aspmx2.googlemail.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -14376,7 +13919,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:13.603Z",
+      "crawledAt": "2026-12-17T12:44:57.723Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14428,7 +13971,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:14.192Z",
+      "crawledAt": "2026-12-17T12:44:57.886Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14455,7 +13998,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:14.220Z",
+      "crawledAt": "2026-12-17T12:44:57.989Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14480,7 +14023,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:16.695Z",
+      "crawledAt": "2026-12-17T12:44:58.734Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14499,7 +14042,7 @@
           {
             "pattern": "{f}{last}",
             "share": 1,
-            "sampleSize": 3
+            "sampleSize": 2
           }
         ],
         "observedFrom": "github-org-commits"
@@ -14528,7 +14071,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:16.761Z",
+      "crawledAt": "2026-12-17T12:45:00.952Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14555,7 +14098,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:18.767Z",
+      "crawledAt": "2026-12-17T12:45:01.094Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14582,7 +14125,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:21.581Z",
+      "crawledAt": "2026-12-17T12:45:02.372Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14609,7 +14152,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:22.066Z",
+      "crawledAt": "2026-12-17T12:45:03.515Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14634,7 +14177,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:23.368Z",
+      "crawledAt": "2026-12-17T12:45:04.496Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14667,7 +14210,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:25.321Z",
+      "crawledAt": "2026-12-17T12:45:06.660Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14694,7 +14237,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:25.762Z",
+      "crawledAt": "2026-12-17T12:45:06.754Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14734,7 +14277,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:25.897Z",
+      "crawledAt": "2026-12-17T12:45:06.860Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -14768,7 +14311,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:27.558Z",
+      "crawledAt": "2026-12-17T12:45:08.358Z",
       "error": null,
       "reachability": "direct",
       "atsOnly": false
@@ -14793,7 +14336,7 @@
       "otherAddressCount": 2,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:28.182Z",
+      "crawledAt": "2026-12-17T12:45:09.165Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14836,7 +14379,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:28.222Z",
+      "crawledAt": "2026-12-17T12:45:09.912Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -14854,8 +14397,8 @@
         "hasMx": true,
         "mx": [
           "alt2.aspmx.l.google.com",
-          "alt3.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt1.aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -14869,7 +14412,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:29.882Z",
+      "crawledAt": "2026-12-17T12:45:11.216Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14902,7 +14445,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:31.268Z",
+      "crawledAt": "2026-12-17T12:45:11.899Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14919,9 +14462,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
           "alt2.aspmx.l.google.com",
-          "ms50596028.msv1.invalid"
+          "aspmx.l.google.com",
+          "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -14935,7 +14478,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:31.307Z",
+      "crawledAt": "2026-12-17T12:45:11.954Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14966,7 +14509,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:31.460Z",
+      "crawledAt": "2026-12-17T12:45:12.365Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -14991,7 +14534,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:31.600Z",
+      "crawledAt": "2026-12-17T12:45:12.999Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15008,9 +14551,9 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
+          "aspmx2.googlemail.com",
           "aspmx3.googlemail.com",
-          "alt2.aspmx.l.google.com",
-          "alt1.aspmx.l.google.com"
+          "alt2.aspmx.l.google.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -15024,7 +14567,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:24:32.804Z",
+      "crawledAt": "2026-12-17T12:45:13.077Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15049,7 +14592,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:33.787Z",
+      "crawledAt": "2026-12-17T12:45:13.210Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15074,7 +14617,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:33.961Z",
+      "crawledAt": "2026-12-17T12:45:14.632Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15092,8 +14635,8 @@
         "hasMx": true,
         "mx": [
           "ALT4.ASPMX.L.GOOGLE.com",
-          "alt1.ASPMX.L.GOOGLE.com",
-          "ALT3.ASPMX.L.GOOGLE.com"
+          "ALT3.ASPMX.L.GOOGLE.com",
+          "ASPMX.L.GOOGLE.com"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -15101,7 +14644,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:34.376Z",
+      "crawledAt": "2026-12-17T12:45:14.733Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15126,7 +14669,7 @@
       "otherAddressCount": 4,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:34.532Z",
+      "crawledAt": "2026-12-17T12:45:14.948Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15157,7 +14700,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:35.205Z",
+      "crawledAt": "2026-12-17T12:45:15.149Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15176,7 +14719,7 @@
           {
             "pattern": "{first}",
             "share": 1,
-            "sampleSize": 2
+            "sampleSize": 1
           }
         ],
         "observedFrom": "github-org-commits"
@@ -15194,7 +14737,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:35.813Z",
+      "crawledAt": "2026-12-17T12:45:16.434Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -15227,7 +14770,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:36.895Z",
+      "crawledAt": "2026-12-17T12:45:16.610Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15245,8 +14788,13 @@
         "patterns": [
           {
             "pattern": "{first}",
-            "share": 1,
-            "sampleSize": 3
+            "share": 0.833,
+            "sampleSize": 5
+          },
+          {
+            "pattern": "{first}.{last}",
+            "share": 0.167,
+            "sampleSize": 1
           }
         ],
         "observedFrom": "github-org-commits"
@@ -15254,8 +14802,8 @@
       "mailPosture": {
         "hasMx": true,
         "mx": [
-          "aspmx.l.google.com",
           "alt3.aspmx.l.google.com",
+          "alt1.aspmx.l.google.com",
           "alt4.aspmx.l.google.com"
         ],
         "hasSpf": true,
@@ -15270,7 +14818,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:24:37.283Z",
+      "crawledAt": "2026-12-17T12:45:17.406Z",
       "error": null,
       "reachability": "pattern",
       "atsOnly": false
@@ -15296,7 +14844,7 @@
       "otherAddressCount": 1,
       "publicRecords": [],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:58.422Z",
+      "crawledAt": "2026-12-17T12:48:51.766Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15332,7 +14880,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:27:58.822Z",
+      "crawledAt": "2026-12-17T12:48:52.413Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15365,7 +14913,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:00.612Z",
+      "crawledAt": "2026-12-17T12:48:53.496Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15406,7 +14954,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:01.881Z",
+      "crawledAt": "2026-12-17T12:48:53.641Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15438,7 +14986,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:01.936Z",
+      "crawledAt": "2026-12-17T12:48:54.513Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15463,7 +15011,7 @@
       "otherAddressCount": 0,
       "publicRecords": [],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:28:11.757Z",
+      "crawledAt": "2026-12-17T12:49:04.413Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15499,7 +15047,7 @@
         }
       ],
       "robotsAllowsCareers": null,
-      "crawledAt": "2026-12-09T20:28:02.161Z",
+      "crawledAt": "2026-12-17T12:48:54.664Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
@@ -15512,13 +15060,23 @@
       "recruiters": [],
       "recruiterCount": 0,
       "publishedContacts": [],
-      "emailPattern": null,
+      "emailPattern": {
+        "domain": "npci.org.in",
+        "patterns": [
+          {
+            "pattern": "{first}.{last}",
+            "share": 1,
+            "sampleSize": 1
+          }
+        ],
+        "observedFrom": "github-org-commits"
+      },
       "mailPosture": {
         "hasMx": true,
         "mx": [
           "mh1.npci.org.in",
           "mh4.npci.org.in",
-          "mh2.npci.org.in"
+          "mh3.npci.org.in"
         ],
         "hasSpf": true,
         "dmarcPolicy": null
@@ -15537,10 +15095,10 @@
         }
       ],
       "robotsAllowsCareers": false,
-      "crawledAt": "2026-12-09T20:28:03.254Z",
+      "crawledAt": "2026-12-17T12:48:55.221Z",
       "error": null,
-      "reachability": "ats-only",
-      "atsOnly": true
+      "reachability": "pattern",
+      "atsOnly": false
     },
     "commerzbank": {
       "slug": "commerzbank",
@@ -15573,7 +15131,7 @@
         }
       ],
       "robotsAllowsCareers": true,
-      "crawledAt": "2026-12-09T20:28:03.269Z",
+      "crawledAt": "2026-12-17T12:48:55.582Z",
       "error": null,
       "reachability": "ats-only",
       "atsOnly": true
